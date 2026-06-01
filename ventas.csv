@@ -1,0 +1,10 @@
+producto,precio,cantidad,ciudad
+Laptop,20000,5,CDMX
+Mouse,500,20,CDMX
+Teclado,,15,Guadalajara
+Monitor,4000,7,Monterrey
+Laptop,21000,,Monterrey
+Mouse,450,25,Guadalajara
+Teclado,900,10,
+Monitor,4200,6,Guadalajara
+Laptop,20000,5,CDMX

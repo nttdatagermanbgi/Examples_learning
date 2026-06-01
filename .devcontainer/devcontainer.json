@@ -1,0 +1,6 @@
+
+{
+  "name": "Python Container",
+  "image": "python:3.12",
+  "postCreateCommand": "pip install pandas numpy matplotlib"
+}
